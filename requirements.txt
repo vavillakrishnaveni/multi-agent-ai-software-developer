@@ -1,0 +1,7 @@
+
+google-genai
+python-dotenv
+langgraph
+pydantic
+pytest
+rich
